@@ -554,7 +554,7 @@
     "too_many_registrations": "Troppi tentativi di registrazione. Riprova più tardi.",
     "too_many_requests": "Troppe richieste. Riprova più tardi.",
     "totp_code": "Codice a due fattori",
-    "totp_code_hint": "Codice di 6 cifre o codice di recupero; lascia vuoto se l'autenticazione a due fattori è disattivata",
+    "totp_code_hint": "Codice di 6 cifre o codice di recupero dalla tua app di autenticazione",
     "totp_disabled": "Autenticazione a due fattori disabilitata.",
     "totp_enabled": "Autenticazione a due fattori abilitata.",
     "totp_invalid": "Codice di autenticazione a due fattori non valido.",
@@ -562,7 +562,7 @@
     "two_factor_auth": "Autenticazione a due fattori",
     "two_factor_enabled_desc": "L'autenticazione a due fattori è attiva per il tuo account.",
     "two_factor_secret": "Chiave segreta",
-    "two_factor_setup_desc": "Proteggi l'account con un'app di autenticazione. Aggiungi questa chiave segreta all'app, poi inserisci il codice di 6 cifre per confermare.",
+    "two_factor_setup_desc": "Proteggi l'account con un'app di autenticazione. Scansiona il codice QR o aggiungi questa chiave segreta all'app, poi inserisci il codice di 6 cifre per confermare.",
     "user_updated": "Utente aggiornato con successo.",
     "username_password_required": "Nome utente e password sono obbligatori",
     "username_taken": "Nome utente già in uso",
@@ -600,5 +600,11 @@
     "type_core": "Core",
     "type_database": "Database",
     "can_manage_backups": "Gestire i backup",
-    "admin_settings": "Impostazioni amministrative"
+    "admin_settings": "Impostazioni amministrative",
+    "two_factor_login_title": "Verifica in due passaggi",
+    "two_factor_login_desc": "Inserisci il codice di 6 cifre dalla tua app di autenticazione o uno dei tuoi codici di recupero.",
+    "two_factor_back_to_login": "Accedi con un altro account",
+    "login_session_expired": "La sessione di accesso è scaduta. Inserisci di nuovo le tue credenziali.",
+    "two_factor_qr_hint": "Scansiona questo codice QR con la tua app di autenticazione oppure inserisci manualmente la chiave segreta.",
+    "two_factor_qr_alt": "Codice QR per la configurazione dell'autenticazione a due fattori"
 }

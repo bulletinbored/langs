@@ -554,7 +554,7 @@
     "too_many_registrations": "Trop de tentatives d'inscription. Veuillez réessayer plus tard.",
     "too_many_requests": "Trop de requêtes. Veuillez réessayer plus tard.",
     "totp_code": "Code à deux facteurs",
-    "totp_code_hint": "Code à 6 chiffres ou code de récupération ; laissez vide si l'authentification à deux facteurs est désactivée",
+    "totp_code_hint": "Code à 6 chiffres ou code de récupération de votre application d'authentification",
     "totp_disabled": "Authentification à deux facteurs désactivée.",
     "totp_enabled": "Authentification à deux facteurs activée.",
     "totp_invalid": "Code d'authentification à deux facteurs invalide.",
@@ -562,7 +562,7 @@
     "two_factor_auth": "Authentification à deux facteurs",
     "two_factor_enabled_desc": "L'authentification à deux facteurs est activée pour votre compte.",
     "two_factor_secret": "Clé secrète",
-    "two_factor_setup_desc": "Protégez votre compte avec une application d'authentification. Ajoutez cette clé secrète à votre application, puis saisissez le code à 6 chiffres pour confirmer.",
+    "two_factor_setup_desc": "Protégez votre compte avec une application d'authentification. Scannez le code QR ou ajoutez cette clé secrète à l'application, puis saisissez le code à 6 chiffres pour confirmer.",
     "user_updated": "Utilisateur mis à jour avec succès.",
     "username_password_required": "Le nom d'utilisateur et le mot de passe sont obligatoires",
     "username_taken": "Nom d'utilisateur déjà utilisé",
@@ -600,5 +600,11 @@
     "type_core": "Core",
     "type_database": "Base de données",
     "can_manage_backups": "Gérer les sauvegardes",
-    "admin_settings": "Paramètres d'administration"
+    "admin_settings": "Paramètres d'administration",
+    "two_factor_login_title": "Vérification à deux facteurs",
+    "two_factor_login_desc": "Saisissez le code à 6 chiffres de votre application d'authentification ou l'un de vos codes de récupération.",
+    "two_factor_back_to_login": "Se connecter avec un autre compte",
+    "login_session_expired": "Votre session de connexion a expiré. Veuillez saisir à nouveau vos identifiants.",
+    "two_factor_qr_hint": "Scannez ce code QR avec votre application d'authentification ou saisissez la clé secrète manuellement.",
+    "two_factor_qr_alt": "Code QR pour la configuration de l'authentification à deux facteurs"
 }

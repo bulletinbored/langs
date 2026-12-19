@@ -554,7 +554,7 @@
     "too_many_registrations": "Demasiados intentos de registro. Inténtalo de nuevo más tarde.",
     "too_many_requests": "Demasiadas solicitudes. Inténtalo de nuevo más tarde.",
     "totp_code": "Código de dos pasos",
-    "totp_code_hint": "Código de 6 dígitos o código de recuperación; déjalo en blanco si la autenticación en dos pasos está desactivada",
+    "totp_code_hint": "Código de 6 dígitos o código de recuperación de tu app de autenticación",
     "totp_disabled": "Autenticación en dos pasos desactivada.",
     "totp_enabled": "Autenticación en dos pasos activada.",
     "totp_invalid": "Código de autenticación en dos pasos no válido.",
@@ -562,7 +562,7 @@
     "two_factor_auth": "Autenticación en dos pasos",
     "two_factor_enabled_desc": "La autenticación en dos pasos está activada para tu cuenta.",
     "two_factor_secret": "Clave secreta",
-    "two_factor_setup_desc": "Protege tu cuenta con una aplicación de autenticación. Añade esta clave secreta a la aplicación y luego introduce el código de 6 dígitos para confirmar.",
+    "two_factor_setup_desc": "Protege tu cuenta con una app de autenticación. Escanea el código QR o añade esta clave secreta a la app y luego introduce el código de 6 dígitos para confirmar.",
     "user_updated": "Usuario actualizado correctamente.",
     "username_password_required": "El nombre de usuario y la contraseña son obligatorios",
     "username_taken": "Nombre de usuario ya en uso",
@@ -600,5 +600,11 @@
     "type_core": "Core",
     "type_database": "Base de datos",
     "can_manage_backups": "Gestionar copias de seguridad",
-    "admin_settings": "Ajustes de administración"
+    "admin_settings": "Ajustes de administración",
+    "two_factor_login_title": "Verificación en dos factores",
+    "two_factor_login_desc": "Introduce el código de 6 dígitos de tu app de autenticación o uno de tus códigos de recuperación.",
+    "two_factor_back_to_login": "Iniciar sesión con otra cuenta",
+    "login_session_expired": "Tu sesión de inicio de sesión ha caducado. Vuelve a introducir tus credenciales.",
+    "two_factor_qr_hint": "Escanea este código QR con tu app de autenticación o introduce la clave secreta manualmente.",
+    "two_factor_qr_alt": "Código QR para configurar la autenticación en dos factores"
 }

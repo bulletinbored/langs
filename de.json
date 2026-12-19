@@ -554,7 +554,7 @@
     "too_many_registrations": "Zu viele Registrierungsversuche. Bitte später erneut versuchen.",
     "too_many_requests": "Zu viele Anfragen. Bitte später erneut versuchen.",
     "totp_code": "Zwei-Faktor-Code",
-    "totp_code_hint": "6-stelliger Code oder Wiederherstellungscode; leer lassen, wenn die Zwei-Faktor-Authentifizierung deaktiviert ist",
+    "totp_code_hint": "6-stelliger Code oder Wiederherstellungscode aus deiner Authenticator-App",
     "totp_disabled": "Zwei-Faktor-Authentifizierung deaktiviert.",
     "totp_enabled": "Zwei-Faktor-Authentifizierung aktiviert.",
     "totp_invalid": "Ungültiger Zwei-Faktor-Authentifizierungscode.",
@@ -562,7 +562,7 @@
     "two_factor_auth": "Zwei-Faktor-Authentifizierung",
     "two_factor_enabled_desc": "Die Zwei-Faktor-Authentifizierung ist für dein Konto aktiviert.",
     "two_factor_secret": "Geheimer Schlüssel",
-    "two_factor_setup_desc": "Schütze dein Konto mit einer Authenticator-App. Füge diesen Schlüssel in der App hinzu und gib dann den 6-stelligen Code zur Bestätigung ein.",
+    "two_factor_setup_desc": "Schütze dein Konto mit einer Authenticator-App. Scanne den QR-Code oder füge diesen geheimen Schlüssel zur App hinzu und gib dann den 6-stelligen Code zur Bestätigung ein.",
     "user_updated": "Benutzer erfolgreich aktualisiert.",
     "username_password_required": "Benutzername und Passwort sind erforderlich",
     "username_taken": "Benutzername bereits vergeben",
@@ -600,5 +600,11 @@
     "type_core": "Core",
     "type_database": "Datenbank",
     "can_manage_backups": "Backups verwalten",
-    "admin_settings": "Admin-Einstellungen"
+    "admin_settings": "Admin-Einstellungen",
+    "two_factor_login_title": "Zwei-Faktor-Verifizierung",
+    "two_factor_login_desc": "Gib den 6-stelligen Code aus deiner Authenticator-App oder einen deiner Wiederherstellungscodes ein.",
+    "two_factor_back_to_login": "Mit einem anderen Konto anmelden",
+    "login_session_expired": "Deine Anmeldesitzung ist abgelaufen. Bitte gib deine Zugangsdaten erneut ein.",
+    "two_factor_qr_hint": "Scanne diesen QR-Code mit deiner Authenticator-App oder gib den geheimen Schlüssel manuell ein.",
+    "two_factor_qr_alt": "QR-Code für die Einrichtung der Zwei-Faktor-Authentifizierung"
 }
