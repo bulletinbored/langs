@@ -606,5 +606,9 @@
     "two_factor_back_to_login": "Accedi con un altro account",
     "login_session_expired": "La sessione di accesso è scaduta. Inserisci di nuovo le tue credenziali.",
     "two_factor_qr_hint": "Scansiona questo codice QR con la tua app di autenticazione oppure inserisci manualmente la chiave segreta.",
-    "two_factor_qr_alt": "Codice QR per la configurazione dell'autenticazione a due fattori"
+    "two_factor_qr_alt": "Codice QR per la configurazione dell'autenticazione a due fattori",
+    "email_greeting": "Ciao {username},",
+    "admin_create_verify_email_intro": "Il tuo account è stato creato. Clicca il pulsante sotto per confermare il tuo indirizzo email:",
+    "smtp_test_email_subject": "Email di test da {site}",
+    "smtp_test_email_body": "<p>Questa è un'email di test inviata dalla pagina di configurazione SMTP del forum.</p><p>Se l'hai ricevuta, le impostazioni SMTP sono corrette.</p>"
 }

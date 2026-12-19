@@ -606,5 +606,9 @@
     "two_factor_back_to_login": "Sign in with a different account",
     "login_session_expired": "Your sign-in session expired. Please enter your credentials again.",
     "two_factor_qr_hint": "Scan this QR code with your authenticator app, or enter the secret key manually.",
-    "two_factor_qr_alt": "QR code for two-factor authentication setup"
+    "two_factor_qr_alt": "QR code for two-factor authentication setup",
+    "email_greeting": "Hello {username},",
+    "admin_create_verify_email_intro": "Your account has been created. Please click the button below to confirm your email address:",
+    "smtp_test_email_subject": "Test email from {site}",
+    "smtp_test_email_body": "<p>This is a test email sent from your forum's SMTP configuration page.</p><p>If you received this, your SMTP settings are correct.</p>"
 }

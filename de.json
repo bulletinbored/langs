@@ -606,5 +606,9 @@
     "two_factor_back_to_login": "Mit einem anderen Konto anmelden",
     "login_session_expired": "Deine Anmeldesitzung ist abgelaufen. Bitte gib deine Zugangsdaten erneut ein.",
     "two_factor_qr_hint": "Scanne diesen QR-Code mit deiner Authenticator-App oder gib den geheimen Schlüssel manuell ein.",
-    "two_factor_qr_alt": "QR-Code für die Einrichtung der Zwei-Faktor-Authentifizierung"
+    "two_factor_qr_alt": "QR-Code für die Einrichtung der Zwei-Faktor-Authentifizierung",
+    "email_greeting": "Hallo {username},",
+    "admin_create_verify_email_intro": "Dein Konto wurde erstellt. Bitte klicke auf die Schaltfläche unten, um deine E-Mail-Adresse zu bestätigen:",
+    "smtp_test_email_subject": "Test-E-Mail von {site}",
+    "smtp_test_email_body": "<p>Dies ist eine Test-E-Mail von der SMTP-Konfigurationsseite deines Forums.</p><p>Wenn du sie erhalten hast, sind deine SMTP-Einstellungen korrekt.</p>"
 }
